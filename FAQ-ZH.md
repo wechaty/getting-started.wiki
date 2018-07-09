@@ -47,3 +47,22 @@ wechaty 可以实现多个微信接入的方案，对外提供统一的接口，
 > 这么理解：wechat4u有的，wechaty都有，反之不一定有，对么？
 
 这个也不是完全确定的，因为wechaty 只是基于wechaty 暴露出来的接口为wechat4u 进行了封装
+
+### 3.3 我发现在根目录下有一个`default.memory-card.json` 的文件，这个文件是干什么的？
+
+`default.memory-card.json` 会用来存储登陆信息，机器人可以通过这个文件实现自动登陆。
+
+### 3.4 既然`default.memory-card.json` 存储了机器人的登陆信息，如果我想启动多个机器人，如何防止每次启动的时候加载不同的信息呢？
+
+如果你想在一个机器上启动多个机器人，你可以通过设置 profile 的值设置不同的机器人登陆信息，对应的你得到多个`*.memory-card.json`文件。有两种方法可以设置profile
+
+##### 1. wechaty 初始化的时候设置profile
+```typescript
+const bot = Wechaty.instance({ profile: 'your-cute-bot-name' })
+```
+##### 2. 通过设置`WECHATY_PROFILE` 环境变量传递profile
+```shell
+WECHATY_PROFILE="your-cute-bot-name" ts-node bot.ts
+```
+
+Then you will see a file called `your-cute-bot-name.memory-card.json` file in the root folder.
