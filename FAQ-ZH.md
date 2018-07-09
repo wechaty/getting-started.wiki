@@ -56,11 +56,11 @@ wechaty 可以实现多个微信接入的方案，对外提供统一的接口，
 
 如果你想在一个机器上启动多个机器人，你可以通过设置 profile 的值设置不同的机器人登陆信息，对应的你得到多个`*.memory-card.json`文件。有两种方法可以设置profile
 
-##### 1. wechaty 初始化的时候设置profile
+1. wechaty 初始化的时候设置profile
 ```typescript
 const bot = Wechaty.instance({ profile: 'your-cute-bot-name' })
 ```
-##### 2. 通过设置`WECHATY_PROFILE` 环境变量传递profile
+2. 通过设置`WECHATY_PROFILE` 环境变量传递profile
 ```shell
 WECHATY_PROFILE="your-cute-bot-name" ts-node bot.ts
 ```
