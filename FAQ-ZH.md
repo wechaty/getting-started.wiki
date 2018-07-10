@@ -62,7 +62,7 @@ const bot = Wechaty.instance({ profile: 'your-cute-bot-name' })
 ```
 **2. 通过设置`WECHATY_PROFILE` 环境变量传递profile**
 ```shell
-WECHATY_PROFILE="your-cute-bot-name" ts-node bot.ts
+WECHATY_PROFILE="your-cute-bot-name" node bot.js
 ```
 
 这样，你就可以在根目录下看到`your-cute-bot-name.memory-card.json`的文件了。
