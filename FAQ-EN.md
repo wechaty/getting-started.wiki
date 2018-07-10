@@ -69,7 +69,7 @@ const bot = Wechaty.instance({ profile: 'your-cute-bot-name' })
 ```
 ##### 2. Set the environment variable for `WECHATY_PROFILE` during the start
 ```shell
-WECHATY_PROFILE="your-cute-bot-name" ts-node bot.ts
+WECHATY_PROFILE="your-cute-bot-name" node bot.js
 ```
 
 Then you will see a file called `your-cute-bot-name.memory-card.json` file in the root folder.
