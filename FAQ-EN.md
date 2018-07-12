@@ -36,7 +36,7 @@ At this moment, wechaty only support personal account
 Related Issue:
 - [Using wechaty to start a wechatOA account](https://github.com/Chatie/wechaty/issues/1016)
 
-## 3. Others
+## 3. Technique
 
 ### 3.1 What is a `Puppet` in Wechaty
 
@@ -73,3 +73,20 @@ WECHATY_PROFILE="your-cute-bot-name" node bot.js
 ```
 
 Then you will see a file called `your-cute-bot-name.memory-card.json` file in the root folder.
+
+
+### 3.6 Why wechaty.on(event, listener) return `Wechaty`
+
+This is for chaining.
+
+Method chaining, also known as named parameter idiom, is a common syntax for invoking multiple method calls in object-oriented programming languages. Each method returns an object, allowing the calls to be chained together in a single statement without requiring variables to store the intermediate results. [More info in wiki](https://en.wikipedia.org/wiki/Method_chaining)
+
+`Wechaty` class support method chaining, you could write code like this:
+```
+const { Wechaty } = require('wechaty')
+const bot = new Wechaty()
+.on('scan', (qrcode, status) =>  {})
+.on('login', user => {})
+.on('message', message => {})
+.start()
+```
