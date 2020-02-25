@@ -1,3 +1,4 @@
+[[中文版 | FAQ ZH]]
 
 ## 1. Cannot login
 
