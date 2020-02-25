@@ -1,3 +1,4 @@
+[[English Version | FAQ]]
 
 ## 1. 无法登录
 
