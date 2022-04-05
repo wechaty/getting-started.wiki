@@ -4,9 +4,6 @@ This Wiki page is for Wechaty developers who are familiar with the v0.x version 
 
 We list all changes below (still under construction), and want to make it easy and clear to all developers for the migrating steps, and help everyone enjoy the newly v1.x with the least trouble.
 
-```text
-
-```
 
 ## Wechaty v1.x Example
 
@@ -30,6 +27,8 @@ Here's its source code repo on GitHub at <http://github.com/wechaty/friday>, and
 ```
 
 ## `UrlLink` can not be used without a `wechaty` instance
+
+> @atorber: 最需要改进的不是代码，而是文档，接口文档还是0.x，比如发送UrlLink怎么构建，摸索了两个小时才搞定...
 
 So and `MiniProgram`, `Location`, and all other Wechaty User Modules (WUM)s.
 
