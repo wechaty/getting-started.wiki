@@ -51,7 +51,7 @@ Here's the ongoing PR to fix it:
 
 - https://github.com/wechaty/puppet-padlocal/pull/125
 
-### PadLocal Workaround
+### Workaround
 
 Using a Wechaty Token Gateway. 
 
@@ -67,7 +67,7 @@ Here's the related issue for the details:
 
 - https://github.com/wechaty/puppet-service/issues/160
 
-### WXWork Workaround
+### Workaround
 
 ```ts
 WECHATY_PUPPET_SERVICE_NO_TLS_INSECURE_CLIENT=true npm start
