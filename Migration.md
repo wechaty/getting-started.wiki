@@ -43,12 +43,6 @@ PadLocal has to use a token gateway for v1.x because it's not finished upgrading
 
 Here's the ongoing PR to fix it: 
 
-- http## PadLocal requires Wechaty Gateway (for now)
-
-PadLocal has to use a token gateway for v1.x because it's not finished upgrading yet.
-
-Here's the ongoing PR to fix it: 
-
 - https://github.com/wechaty/puppet-padlocal/pull/125
 
 ### PadLocal Workaround
