@@ -4,8 +4,14 @@ This Wiki page is for Wechaty developers who are familiar with the v0.x version 
 
 We list all changes below (still under construction), and want to make it easy and clear to all developers for the migrating steps, and help everyone enjoy the newly v1.x with the least trouble.
 
+## Getting Started
 
-## Wechaty v1.x Example
+We are suggesting to start using Wechaty v1.x with our official getting started repo first, and then refer to our community bot second.
+
+- [Wechaty Getting Started](https://github.com/wechaty/getting-started): Official getting started entrypoint
+- [Friday BOT](https://github.com/wechaty/friday): A great example, working Wechaty v1.x open source project
+
+### The Friday BOT
 
 The [Friday BOT](https://wechaty.js.org/docs/showcases/friday-bot) is the bot that is serving the Wechaty community for the past years.
 
