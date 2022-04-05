@@ -1,5 +1,21 @@
 # From v0.x to v1.x
 
+This Wiki page is for Wechaty developers who are familiar with the v0.x version and want to upgrade their code to v1.x.
+
+We list all changes below (still under construction), and want to make it easy and clear to all developers for the migrating steps, and help everyone enjoy the newly v1.x with the least trouble.
+
+```text
+
+```
+
+## Wechaty v1.x Example
+
+The [Friday BOT](https://wechaty.js.org/docs/showcases/friday-bot) is the bot that is serving the Wechaty community for the past years.
+
+It is based on the latest [Wechaty v1.x version](https://github.com/wechaty/friday/blob/main/package.json), running online, and works like a charm.
+
+Here's its source code repo on GitHub at <http://github.com/wechaty/friday>, and you can visit its running dashboard at <http://friday.chatie.io:5200/>
+
 ## `Wechaty` became an `Interface`
 
 ```diff
