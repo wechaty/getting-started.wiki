@@ -59,9 +59,9 @@ Here's how Friday makes it: https://github.com/wechaty/friday/blob/main/scripts/
 
 Explanation: use wechaty@0.78 to convert Puppet PadLocal to a standard Puppet Service, then use Wechaty@1.x with this new service via gRPC and a new token.
 
-## 4. WXWork requires to disable TLS (for now)
+## 4. WXWork & Paimon requires to disable TLS (for now)
 
-WXWork has to disable TLS when you are using Wechaty v1.x because it does not support TLS yet.
+[WXWork](https://wechaty.js.org/docs/puppet-services/wxwork) and [Paimon](https://wechaty.js.org/docs/puppet-services/paimon] have to disable TLS when you are using Wechaty v1.x because it does not support TLS yet.
 
 Here's the related issue for the details:
 
