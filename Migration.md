@@ -61,7 +61,7 @@ Explanation: use wechaty@0.78 to convert Puppet PadLocal to a standard Puppet Se
 
 ## 4. WXWork & Paimon requires to disable TLS (for now)
 
-[WXWork](https://wechaty.js.org/docs/puppet-services/wxwork) and [Paimon](https://wechaty.js.org/docs/puppet-services/paimon] have to disable TLS when you are using Wechaty v1.x because it does not support TLS yet.
+[WXWork](https://wechaty.js.org/docs/puppet-services/wxwork) and [Paimon](https://wechaty.js.org/docs/puppet-services/paimon) have to disable TLS when you are using Wechaty v1.x because it does not support TLS yet.
 
 Here's the related issue for the details:
 
