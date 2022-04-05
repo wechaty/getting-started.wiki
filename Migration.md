@@ -59,31 +59,9 @@ Here's how Friday makes it: https://github.com/wechaty/friday/blob/main/scripts/
 
 Explanation: use wechaty@0.78 to convert Puppet PadLocal to a standard Puppet Service, then use Wechaty@1.x with this new service via gRPC and a new token.
 
-## WXWork requires disable TLS (for now)
+## 4. WXWork requires to disable TLS (for now)
 
 WXWork has to disable TLS when you are using Wechaty v1.x because it does not support TLS yet.
-
-Here's the related issue for the details:
-
-- https://github.com/wechaty/puppet-service/issues/160
-
-### WXWork Workaround
-
-```ts
-WECHATY_PUPPET_SERVICE_NO_TLS_INSECURE_CLIENT=true npm start
-```s://github.com/wechaty/puppet-padlocal/pull/125
-
-### PadLocal Workaround
-
-Using a Wechaty Token Gateway. 
-
-Here's how Friday makes it: <https://github.com/wechaty/friday/blob/main/scripts/token-gateway.sh>
-
-Explanation: use wechaty@0.78 to convert Puppet PadLocal to a standard Puppet Service, then use Wechaty@1.x with this new service via gRPC and a new token.
-
-## 4. WXWork requires disabling TLS (for now)
-
-[WXWork](https://wechaty.js.org/docs/puppet-services/wxwork) has to disable TLS when you are using Wechaty v1.x because it does not support TLS yet.
 
 Here's the related issue for the details:
 
