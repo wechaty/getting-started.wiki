@@ -13,7 +13,7 @@ It is based on the latest [Wechaty v1.x version](https://github.com/wechaty/frid
 
 Here's its source code repo on GitHub at <http://github.com/wechaty/friday>, and you can visit its running dashboard at <http://friday.chatie.io:5200/>
 
-## `Wechaty` became an `Interface`
+## 1. `Wechaty` became an `Interface`
 
 ```diff
 - import { Wechaty } from 'wechaty'
@@ -26,7 +26,7 @@ Here's its source code repo on GitHub at <http://github.com/wechaty/friday>, and
 + const wechaty2 = WechatyBuilder.singleton()
 ```
 
-## `UrlLink` can not be used without a `wechaty` instance
+## 2. `UrlLink` can not be used without a `wechaty` instance
 
 > @atorber: 最需要改进的不是代码，而是文档，接口文档还是0.x，比如发送UrlLink怎么构建，摸索了两个小时才搞定...
 
