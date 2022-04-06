@@ -25,11 +25,11 @@ Here's its source code repo on GitHub at <http://github.com/wechaty/friday>, and
 - import { Wechaty } from 'wechaty'
 + import { WechatyBuilder } From 'wechaty'
 
-- const wechaty1 = new Wechaty()
-+ const wechatyt1 = WechatyBuilder.build()
+- const bot = new Wechaty()
++ const bot = WechatyBuilder.build()
 // or
-- const wechaty2 = Wechaty.instance()
-+ const wechaty2 = WechatyBuilder.singleton()
+- const bot1 = Wechaty.instance()
++ const bot1 = WechatyBuilder.singleton()
 ```
 
 ## 2. `UrlLink` can not be used without a `wechaty` instance
@@ -40,7 +40,7 @@ So and `MiniProgram`, `Location`, and all other Wechaty User Modules (WUM)s.
 
 ```diff
 - const urlLink = UrlLink.create('https://github.com')
-+ const urlLink = wechaty.UrlLink.create('https://github.com')
++ const urlLink = bot.UrlLink.create('https://github.com')
 ```
 
 ## 3. PadLocal requires Wechaty Gateway (for now)
