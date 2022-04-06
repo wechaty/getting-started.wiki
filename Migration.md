@@ -28,8 +28,8 @@ Here's its source code repo on GitHub at <http://github.com/wechaty/friday>, and
 - const bot = new Wechaty()
 + const bot = WechatyBuilder.build()
 // or
-- const bot1 = Wechaty.instance()
-+ const bot1 = WechatyBuilder.singleton()
+- const bot = Wechaty.instance()
++ const bot = WechatyBuilder.singleton()
 ```
 
 ## 2. `UrlLink` can not be used without a `wechaty` instance
