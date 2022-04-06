@@ -41,6 +41,19 @@ So and `MiniProgram`, `Location`, and all other Wechaty User Modules (WUM)s.
 ```diff
 - const urlLink = UrlLink.create('https://github.com')
 + const urlLink = bot.UrlLink.create('https://github.com')
+// or
+- const urlLink = new UrlLink ({
+-   description : 'WeChat Bot SDK for Individual Account, Powered by TypeScript, Docker, and Love',
+-   thumbnailUrl: 'https://avatars0.githubusercontent.com/u/25162437?s=200&v=4',
+-   title       : 'Welcome to Wechaty',
+-   url         : 'https://github.com/wechaty/wechaty',
+- })
++ const urlLink = new bot.UrlLink ({
++   description : 'WeChat Bot SDK for Individual Account, Powered by TypeScript, Docker, and Love',
++   thumbnailUrl: 'https://avatars0.githubusercontent.com/u/25162437?s=200&v=4',
++   title       : 'Welcome to Wechaty',
++   url         : 'https://github.com/wechaty/wechaty',
++ })
 ```
 
 ## 3. PadLocal requires Wechaty Gateway (for now)
